@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edición de registros | AgroTrazabilidad</title>
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+    <link rel="stylesheet" href="css/forms.css">
+</head>
+<body class="dashboard">
+    <aside class="sidebar">
+        <div class="sidebar__brand">
+            <span class="sidebar__logo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21v-9"></path><path d="M12 13c-4 0-6-2-6-6 4 0 6 2 6 6Z"></path><path d="M12 16c4 0 6-2 6-6-4 0-6 2-6 6Z"></path></svg></span>
+            <strong class="sidebar__brand-name">AgroTrazabilidad</strong>
+        </div>
+
+        <nav class="sidebar__nav" aria-label="Menú principal">
+            <a href="dashboard.html" class="sidebar__link"><span class="sidebar__dot"></span>Productores</a>
+            <a href="products.html" class="sidebar__link"><span class="sidebar__dot"></span>Productos</a>
+            <a href="lots.html" class="sidebar__link"><span class="sidebar__dot"></span>Lotes</a>
+            <a href="events.html" class="sidebar__link"><span class="sidebar__dot"></span>Eventos</a>
+            <a href="consultation.html" class="sidebar__link"><span class="sidebar__dot"></span>Consulta</a>
+            <a href="history.html" class="sidebar__link"><span class="sidebar__dot"></span>Historial</a>
+            <a href="edition.html" class="sidebar__link sidebar__link--active"><span class="sidebar__dot"></span>Edición</a>
+            <a href="report.html" class="sidebar__link"><span class="sidebar__dot"></span>Reporte</a>
+        </nav>
+
+        <a class="sidebar__logout" href="indext.html">Cerrar sesión</a>
+    </aside>
+
+    <main class="dashboard__main">
+        <section class="dashboard__content edition">
+            <h1 class="dashboard__title">Edición de registros</h1>
+
+            <form class="edition-form" id="edition-form">
+                <div class="edition-form__lot">
+                    <div class="form-field">
+                        <label class="form-field__label" for="edition-lot">Código de lote</label>
+                        <select class="form-field__select edition-form__lot-select" id="edition-lot">
+                            <option value="LT-0231">LT-0231</option>
+                            <option value="LT-0232">LT-0232</option>
+                            <option value="LT-0233">LT-0233</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="edition-form__grid">
+                    <div class="form-field">
+                        <label class="form-field__label" for="edition-product">Nombre del producto</label>
+                        <input class="form-field__input" id="edition-product" type="text" value="Café Pergamino">
+                    </div>
+
+                    <div class="form-field">
+                        <label class="form-field__label" for="edition-type">Tipo</label>
+                        <select class="form-field__select" id="edition-type">
+                            <option value="Grano">Grano</option>
+                            <option value="Fruta">Fruta</option>
+                            <option value="Vegetal">Vegetal</option>
+                            <option value="Lácteo">Lácteo</option>
+                        </select>
+                    </div>
+
+                    <div class="form-field">
+                        <label class="form-field__label" for="edition-stage">Etapa actual</label>
+                        <select class="form-field__select" id="edition-stage">
+                            <option value="Siembra">Siembra</option>
+                            <option value="Cosecha">Cosecha</option>
+                            <option value="Almacenamiento">Almacenamiento</option>
+                            <option value="Procesamiento">Procesamiento</option>
+                            <option value="Empaque">Empaque</option>
+                            <option value="Transporte">Transporte</option>
+                        </select>
+                    </div>
+                </div>
+
+                <p class="edition-form__notice">Selecciona un lote para cargar y editar su información.</p>
+
+                <button class="form-button edition-form__button" type="submit">Guardar cambios</button>
+            </form>
+
+            <div class="edition-form__feedback" id="edition-feedback" role="status" aria-live="polite"></div>
+        </section>
+    </main>
+
+    <script src="js/edition.js" defer></script>
+</body>
+</html>

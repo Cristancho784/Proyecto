@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Consulta de trazabilidad | AgroTrazabilidad</title>
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+    <link rel="stylesheet" href="css/forms.css">
+</head>
+<body class="dashboard">
+    <aside class="sidebar">
+        <div class="sidebar__brand">
+            <span class="sidebar__logo">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M12 21v-9"></path>
+                    <path d="M12 13c-4 0-6-2-6-6 4 0 6 2 6 6Z"></path>
+                    <path d="M12 16c4 0 6-2 6-6-4 0-6 2-6 6Z"></path>
+                </svg>
+            </span>
+            <strong class="sidebar__brand-name">AgroTrazabilidad</strong>
+        </div>
+
+        <nav class="sidebar__nav" aria-label="Menú principal">
+            <a href="dashboard.html" class="sidebar__link"><span class="sidebar__dot"></span>Productores</a>
+            <a href="products.html" class="sidebar__link"><span class="sidebar__dot"></span>Productos</a>
+            <a href="lots.html" class="sidebar__link"><span class="sidebar__dot"></span>Lotes</a>
+            <a href="events.html" class="sidebar__link"><span class="sidebar__dot"></span>Eventos</a>
+            <a href="consultation.html" class="sidebar__link sidebar__link--active"><span class="sidebar__dot"></span>Consulta</a>
+            <a href="history.html" class="sidebar__link"><span class="sidebar__dot"></span>Historial</a>
+            <a href="edition.html" class="sidebar__link"><span class="sidebar__dot"></span>Edición</a>
+            <a href="report.html" class="sidebar__link"><span class="sidebar__dot"></span>Reporte</a>
+        </nav>
+
+        <a class="sidebar__logout" href="indext.html">Cerrar sesión</a>
+    </aside>
+
+    <main class="dashboard__main">
+        <section class="dashboard__content consultation">
+            <h1 class="dashboard__title consultation__title">Consulta de trazabilidad</h1>
+
+            <form class="consultation-form" id="consultation-form">
+                <div class="consultation-form__search">
+                    <input class="consultation-form__input" id="lot-search" type="text" list="lot-codes" placeholder="Ingresa el código del lote (ej. LT-0231)" autocomplete="off">
+                    <datalist id="lot-codes">
+                        <option value="LT-0231"></option>
+                        <option value="LT-0232"></option>
+                        <option value="LT-0233"></option>
+                    </datalist>
+                    <button class="consultation-form__clear" id="clear-search" type="button" aria-label="Limpiar búsqueda" hidden>×</button>
+                </div>
+
+                <div class="consultation-result" id="consultation-result" aria-live="polite">
+                    <div class="consultation-result__empty">
+                        <span class="consultation-result__icon">⌕</span>
+                        <strong>Consulta la trazabilidad de un lote</strong>
+                        <p>Ingresa un código existente para ver su información.</p>
+                    </div>
+                </div>
+
+                <button class="form-button consultation-form__button" type="submit">Buscar</button>
+            </form>
+        </section>
+    </main>
+
+    <script src="js/consultation.js" defer></script>
+</body>
+</html>

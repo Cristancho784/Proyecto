@@ -1,0 +1,46 @@
+.dashboard {
+    min-height: 100vh;
+    display: grid;
+    grid-template-columns: 210px 1fr;
+    background: #fff;
+}
+
+.sidebar {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background: linear-gradient(180deg, #164f43 0%, #073c34 100%);
+    color: #fff;
+}
+
+.sidebar__brand { height: 62px; display: flex; align-items: center; gap: 12px; padding: 0 18px; border-bottom: 1px solid rgba(255, 255, 255, 0.09); }
+.sidebar__brand-name { font-size: 15px; }
+.sidebar__logo { width: 38px; height: 38px; display: grid; place-items: center; border: 1px solid rgba(255, 255, 255, 0.12); border-radius: 7px; background: rgba(0, 0, 0, 0.12); }
+.sidebar__logo svg { width: 23px; height: 23px; fill: none; stroke: #fff; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+.sidebar__nav { display: flex; flex-direction: column; gap: 2px; padding: 15px 0; }
+.sidebar__link { height: 43px; display: flex; align-items: center; gap: 13px; padding: 0 26px; color: #c4d7d1; font-size: 13px; text-decoration: none; }
+.sidebar__dot { width: 5px; height: 5px; flex: 0 0 5px; border-radius: 50%; background: #f0f4f2; }
+.sidebar__link:hover, .sidebar__link--active { color: #fff; background: rgba(255, 255, 255, 0.035); }
+.sidebar__link--active { box-shadow: inset 3px 0 0 rgba(255, 255, 255, 0.28); }
+.sidebar__logout { margin: auto 20px 18px; padding: 10px; border: 1px solid rgba(255, 255, 255, 0.14); border-radius: 6px; color: #c9d9d4; text-align: center; font-size: 12px; text-decoration: none; }
+
+.dashboard__main { min-width: 0; background: #fff; }
+.dashboard__content { width: 100%; padding: 16px 14px 40px; }
+.dashboard__title { margin: 0 0 18px; color: #2d2f3a; font-size: 25px; letter-spacing: -0.7px; }
+
+@media (max-width: 700px) {
+    .dashboard { grid-template-columns: 170px 1fr; }
+    .sidebar__brand { padding: 0 10px; }
+    .sidebar__brand-name { font-size: 12px; }
+    .sidebar__link { padding: 0 16px; }
+}
+
+@media (max-width: 520px) {
+    .dashboard { display: block; }
+    .sidebar { min-height: auto; }
+    .sidebar__brand { height: 58px; }
+    .sidebar__nav { display: grid; grid-template-columns: repeat(2, 1fr); padding: 8px; }
+    .sidebar__link { height: 38px; }
+    .sidebar__logout { margin: 8px; }
+    .dashboard__content { padding: 20px; }
+}

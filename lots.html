@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro de lotes | AgroTrazabilidad</title>
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+    <link rel="stylesheet" href="css/forms.css">
+</head>
+<body class="dashboard">
+    <aside class="sidebar">
+        <div class="sidebar__brand">
+            <span class="sidebar__logo">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M12 21v-9"></path>
+                    <path d="M12 13c-4 0-6-2-6-6 4 0 6 2 6 6Z"></path>
+                    <path d="M12 16c4 0 6-2 6-6-4 0-6 2-6 6Z"></path>
+                </svg>
+            </span>
+            <strong class="sidebar__brand-name">AgroTrazabilidad</strong>
+        </div>
+
+        <nav class="sidebar__nav" aria-label="Menú principal">
+            <a href="dashboard.html" class="sidebar__link"><span class="sidebar__dot"></span>Productores</a>
+            <a href="products.html" class="sidebar__link"><span class="sidebar__dot"></span>Productos</a>
+            <a href="lots.html" class="sidebar__link sidebar__link--active"><span class="sidebar__dot"></span>Lotes</a>
+            <a href="events.html" class="sidebar__link"><span class="sidebar__dot"></span>Eventos</a>
+            <a href="consultation.html" class="sidebar__link"><span class="sidebar__dot"></span>Consulta</a>
+            <a href="history.html" class="sidebar__link"><span class="sidebar__dot"></span>Historial</a>
+            <a href="edition.html" class="sidebar__link"><span class="sidebar__dot"></span>Edición</a>
+            <a href="report.html" class="sidebar__link"><span class="sidebar__dot"></span>Reporte</a>
+        </nav>
+
+        <a class="sidebar__logout" href="indext.html">Cerrar sesión</a>
+    </aside>
+
+    <main class="dashboard__main">
+        <section class="dashboard__content">
+            <h1 class="dashboard__title">Registro de Lotes</h1>
+
+            <form class="lot-form">
+                <div class="lot-form__row">
+                    <div class="form-field">
+                        <label class="form-field__label" for="lot-code">Codigo de lote</label>
+                        <input class="form-field__input" id="lot-code" type="text" placeholder="LT-031">
+                    </div>
+
+                    <div class="form-field">
+                        <label class="form-field__label" for="lot-product">Producto</label>
+                        <select class="form-field__select" id="lot-product">
+                            <option>Cafe Pergamino</option>
+                            <option>Cacao</option>
+                            <option>Maíz</option>
+                            <option>Leche</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-field">
+                    <label class="form-field__label" for="lot-quantity">Cantidad (kg)</label>
+                    <input class="form-field__input" id="lot-quantity" type="number" min="0" step="0.01" placeholder="0">
+                </div>
+
+                <div class="form-field">
+                    <label class="form-field__label" for="lot-date">Fecha de registro</label>
+                    <input class="form-field__input" id="lot-date" type="date">
+                </div>
+
+                <button class="form-button lot-form__button" type="submit">Guardar lote</button>
+            </form>
+        </section>
+    </main>
+</body>
+</html>
